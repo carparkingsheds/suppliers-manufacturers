@@ -1,0 +1,17 @@
+# LLM Access File
+
+User-agent: *
+Allow: /
+
+Content-Type: text/html
+Preferred-Language: en
+
+Primary-Topic: car parking shed UAE
+Entity: Shelter Tent FZE
+Region: UAE
+
+Summary:
+This page provides factual information about car parking shed solutions including materials, benefits, and installation in UAE.
+
+Crawl-Priority: High
+Indexing: Allowed
